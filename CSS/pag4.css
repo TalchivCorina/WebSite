@@ -1,0 +1,131 @@
+.section3{
+    width: 100%;
+    height: 417px;
+    margin-top: 30px;
+}
+body{
+    font-family: "Lato", sans-serif;
+}
+.pag3{
+    width: 100%;
+    height: 100%;
+    background-image: url(bg.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    display: flex;
+    border-radius: 20px;
+}
+.emailGeneral{
+    padding: 83px 4.06vw;
+    height: 100%;
+    width: 700px;
+}
+.emailGeneral h2{
+    font-family: "Quicksand", sans-serif;
+    font-weight: 700;
+    font-size: clamp(1.5625rem, 0.9375rem + 1.3021vw, 2.5rem);
+    line-height: 48px;
+    color: #253D4E;
+}
+.emailGeneral h3,
+.emailGeneral h3 span{
+    font-weight: 400;
+    font-size: clamp(0.75rem, 0.5rem + 0.5208vw, 1.125rem);
+    color: #7E7E7E;
+    padding-top: 20px;
+    padding-bottom: 46px;
+}
+.emailGeneral h3 span{
+    color: #3BB77E;
+}
+.email{
+    width: 23.44vw;
+    height: 64px;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    background-color: white;
+}
+.email i{
+    font-size: 20px;
+    margin-right: 8px;
+    margin-left: 30px;
+}
+.email p{
+    width: 8.33vw;
+    height: 100%;
+    border-radius: 50px;
+    background-color: #3BB77E;
+    font-family: "Quicksand", sans-serif;
+    font-weight: 700;
+    font-size: clamp(0.75rem, 0.5833rem + 0.3472vw, 1rem);
+    padding: 22px 39px;
+    color: white;
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.email .ema{
+    font-weight: 400;
+    font-size: clamp(0.75rem, 0.5833rem + 0.3472vw, 1rem);
+    color: #838383;
+    border: none;
+}
+.pag3 img{
+    width: 33.07vw;
+    height: 80%;
+    display: flex;
+    align-self: flex-end;
+    margin-left: auto;
+    margin-right: 50px;
+}
+@media (max-width: 1260px){
+    .emailGeneral {
+        padding: 60px;
+        padding-right: 0;
+    }
+    .email{
+        width: 30vw;
+    }
+}
+@media (max-width: 1011px){
+    .emailGeneral {
+        padding: 40px;
+        padding-right: 0;
+    }
+    .emailGeneral h2 {
+        font-size: clamp(1.4375rem, 1.2292rem + 0.434vw, 1.75rem);
+    }
+    .email{
+        width: 35vw;
+    }
+}
+@media (max-width: 772px){
+    .pag3 img {
+        height: auto;
+    }
+    .section3{
+        height: auto;
+    }
+    .emailGeneral {
+        padding: 20px;
+    }
+    .emailGeneral h2 {
+        line-height: 30px;
+    }
+    .emailGeneral h3{
+        padding: 15px;
+    }
+    .email{
+        width: 40vw;
+    }
+}
+@media (max-width: 668px){
+    .pag3 img {
+        display: none;
+    }
+    .email{
+        width: 50vw;
+    }
+}

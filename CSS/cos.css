@@ -1,0 +1,200 @@
+/* CART */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.bodyCart{
+    width: 100%;
+    background-color: #253d4e16;
+    padding: 100px;
+}
+.tit{
+    font-size: 50px;
+    font-family: "Quicksand", sans-serif;
+    font-weight: 700;
+    color: #253D4E;
+    margin-left: 20px;
+}
+#divafisare{
+    width: 100%;
+}
+ul{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+}
+li{
+    margin: 20px;
+    width: 230px;
+    height: 300px;
+    background-color:#a3d3f379;
+}
+.delete-btn {
+    background-color: #d00606;
+    color: #fff;
+    border: none;
+    padding: 2px 5px;
+    cursor: pointer;
+    width: 20px;
+    font-size: 13px;
+    height: 20px;
+    border-radius: 3px;
+    margin-left: 180px;
+    margin-bottom: 20px;
+}
+.pop1{
+    padding: 30px;
+    width: 100%;
+    height: 260px;
+}
+.pop1 img{
+    width: 100px;
+    height: auto;
+    margin: 0 35px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 9px;
+}
+.pop1 p{
+    font-size: 14px;
+    color: #253D4E;
+    font-weight: 400;
+    font-family: "Quicksand", sans-serif;
+    padding: 8px 0;
+}
+.pop1 h2{
+    color: #253D4E;
+    font-size: 20px;
+    font-weight: 700px;
+    line-height: 19px;
+    padding: 9px 0;
+    
+}
+.pop1 h3{
+    font-size: 20px;
+    color: #253D4E;
+    font-weight: 400;
+    font-family: "Quicksand", sans-serif;
+}
+.pop1 h3 span{
+    color: #3BB77E;
+    padding-right: 10px;
+    font-size: 25px;
+}
+.back-button { 
+    margin-top: 20px; 
+    display: inline-block; 
+    padding: 10px 15px; 
+    background: #253d4e9c; 
+    color: white; 
+    border: none; 
+    cursor: pointer; 
+    border-radius: 5px; 
+    margin-left: 20px;
+}
+.checkout{
+    margin-top: 20px; 
+    display: inline-block; 
+    padding: 10px 15px; 
+    background: #253D4E; 
+    color: white; 
+    border: none; 
+    cursor: pointer; 
+    border-radius: 5px; 
+    margin-left: 15px;
+}
+h3 s{
+    margin-left: 65px;
+}
+ul{
+    list-style: none;
+}
+.card2{
+    width: 80%;
+    height: 600px;
+    padding: 50px;
+    padding-top: 70px;
+    border-radius: 15px;
+    align-items: center;
+    justify-content: center;
+    display: none;
+    margin: 0 auto;
+}
+.form-container {
+    background-color: #253D4E;
+    padding: 50px;
+    border-radius: 15px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+    width: 23.44vw;
+    color: #fff;
+    width: 100%;
+    margin-bottom: 20px;
+}
+#paymentForm{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+.form-container h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-weight: 400;
+    letter-spacing: 1.5px;
+}
+
+form .input-group {
+    margin-bottom: 20px;
+    display: flex;
+    width: 300px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 14px;
+    opacity: 0.85;
+}
+
+.input-group input {
+    width: 70%;
+    padding: 10px;
+    border: none;
+    border-bottom: 1px solid #888;
+    background: transparent;
+    color: #fff;
+    font-size: 15px;
+    margin-left: auto;
+}
+#suma{
+    margin-left: 40px;
+}
+.input-group input:focus {
+    outline: none;
+    border-color: #fff;
+}
+
+.butan {
+    width: 90%;
+    padding: 12px;
+    background: #4d4f56;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    margin: 0 auto;
+    transition: background-color 0.3s ease;
+}
+
+.submit-btn:hover {
+    background: #676a71;
+}
+@media (max-width: 995px){
+    form .input-group {
+        width: 15.625vw;
+    }
+    .card2{
+        width: 100%;
+    }
+}

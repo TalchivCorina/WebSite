@@ -1,0 +1,138 @@
+footer{
+    width: 100%;
+    height: auto;
+    margin-top: 212px;
+    font-family: "Lato", sans-serif;
+    margin-bottom: 48px;
+}
+.foot{
+    width: 100%;
+    display: grid;
+    grid-template-columns: 15.63vw repeat(4, 1fr) 15.63vw;
+    gap: 50px;
+}
+.adrese p{
+    font-weight: 700;
+    line-height: 24px;
+    font-size: clamp(0.75rem, 0.5417rem + 0.434vw, 1.0625rem);
+    padding-top: 22px;
+    padding-bottom: 30px;
+    color: #253D4E;
+}
+.contacti svg,
+.contacti i{
+    width: 16px;
+    height: 16px;
+    fill: #3BB77E;
+    color: #3BB77E;
+    margin-right: 8px;
+}
+.contacti{
+    margin-bottom: 16px;
+}
+.section a,
+.app p,
+.adrese a{
+    font-weight: 500;
+    font-size: clamp(0.625rem, 0.4167rem + 0.434vw, 0.9375rem);
+    text-decoration: none;
+    color: #253D4E;
+}
+li{
+    list-style: none;
+}
+.section{
+    padding: 15px 12px;
+}
+.section li{
+    margin-bottom: 13px;
+}
+.section h2,
+.app h2{
+    font-family: "Quicksand", sans-serif;
+    font-weight: 700;
+    font-size: clamp(0.9375rem, 0.5625rem + 0.7813vw, 1.5rem);
+    color: #253D4E;
+    margin-bottom: 20px;
+}
+.app{
+    padding: 12px;
+}
+.app .imagini{
+    display: flex;
+    margin-top: 69px;
+    margin-bottom: 48px;
+    flex-wrap: wrap;
+}
+.imagini img{
+    margin-right: 12px;
+    width: 6.67vw;
+    height: auto;
+    margin-top: 12px;
+}
+@media(max-width:1325px){
+    footer{
+        margin-top: 50px;
+    }
+    .foot {
+        gap: 10px;
+        grid-template-columns: 18vw repeat(4, 1fr) 15vw;
+    }
+    .section {
+        padding: 0;
+        padding-top: 12px;
+    }
+    .adrese p{
+        line-height: 15px;
+        padding: 10px 0;
+    }
+    .contacti{
+        margin-bottom: 0px;
+    }
+    .app{
+        padding: 12px 5px;
+    }
+    .app .imagini {
+        margin: 40px 0;
+    }
+}
+@media (max-width: 931px){
+    .foot {
+        gap: 0px;
+    }
+}
+@media (max-width: 780px){
+    .foot{
+        display: flex;
+        flex-wrap: wrap;
+        width: 100%;
+        align-items: center;
+    }
+    .section{
+        width: 20%;
+    }
+    .adrese{
+        width: 100%;
+    }
+    .app {
+        display: flex;
+        flex-wrap: wrap;
+        width: 100%;
+    }
+    .app .imagini {
+        margin: 0;
+        width: 200px;
+        display: flex;
+        justify-content: center;
+    }
+    .imagini img{
+        width: 80px;
+        margin-top: 0;
+    }
+    .section li {
+        margin-bottom: 6px;
+    }
+    .section h2, .app h2 {
+        margin-bottom: 6px;
+    }
+}

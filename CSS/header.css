@@ -1,0 +1,322 @@
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Quicksand:wght@300..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    width: 100%;
+    height: auto;
+    font-family: "Quicksand", sans-serif;
+    margin-top: 30px;
+}
+.container_menu{
+    width: 82.6vw;
+    margin: 0 auto;
+}
+.header_menu{
+    width: 100%;
+    height: auto;
+    display: flex;
+    align-items: center;
+}
+.logo{
+    display: flex;
+    width: 10vw;
+    height: 55px;
+    align-items: center;
+}
+.logo img{
+    /* width: 4.23vw; */
+    height: 50px;
+    object-fit: cover;
+    object-position: center;
+}
+.unire h1{
+    color: #3BB77E;
+    font-size: clamp(1.5rem, 1.1667rem + 0.6944vw, 2rem);
+    /* 32px */
+}
+.unire h6{
+    color: #253D4E;
+    font-size: clamp(0.5rem, 0.375rem + 0.2604vw, 0.6875rem);
+    /* 11px  */
+}
+.search_container {
+  display: flex;
+  align-items: center;
+  margin: 0 auto;
+  border: 2px solid #c9e3ce;
+  border-radius: 5px;
+  padding: 5px 10px;
+  width: 32.55vw;
+  height: 54px;
+  background-color: white;
+}
+.selectarea{
+    width: 8.07vw;
+    height: 50px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    
+}
+.selectarea select {
+  border: none;
+  background: transparent;
+  font-size: clamp(0.625rem, 0.4583rem + 0.3472vw, 0.875rem);  /* 14px */
+  padding-right: 10px;
+  outline: none;
+  font-family: "Quicksand", sans-serif;
+}
+.search_container hr {
+    width: 1px;
+    height: 20px;
+    background-color: #CACACA;
+    border: none;
+    margin: 0 10px;
+  }
+#search_input {
+  border: none;
+  padding: 8px;
+  font-size: clamp(0.75rem, 0.5833rem + 0.3472vw, 1rem);
+  /* 16px */
+  width: 15vw;
+  color: #838383;
+}
+
+#buton {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #838383;
+  font-size: clamp(0.8125rem, 0.5982rem + 0.4464vw, 1rem);
+  /* 16px */
+  margin-left: auto;
+  
+}
+#buton:hover {
+  color: #000;
+}
+.selectarea2{
+    width: 8.54vw;
+    height: 40px;
+    border-radius: 5px;
+    border: 1px solid #ECECEC;
+    box-shadow: 5px 5px 15px #0000000D;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+}
+.selectarea2 select {
+    border: none;
+    background: transparent;
+    font-size: clamp(0.625rem, 0.4583rem + 0.3472vw, 0.875rem);    outline: none;
+    font-family: "Quicksand", sans-serif;
+    color: #3BB77E;
+}
+
+.info{
+    display: flex;
+    align-items: center;
+    gap: 1.25vw;
+    margin-left: auto;
+    justify-content: end;
+}
+.compare{
+    display: flex;
+    color: #2c3e50;
+}
+.compare1,
+.compare img {
+    position: relative;
+    width: 1.25vw;
+    display: inline-block;
+    font-size: clamp(1.25rem, 1.0417rem + 0.434vw, 1.5625rem);
+}  
+.badge1 {
+    position: absolute;
+    top: -5px;
+    right: -10px;
+    background-color: #3BB77E;
+    color: white;
+    border-radius: 50%;
+    padding: 1px 5px;
+    font-size: 12px;
+    font-weight: bold;
+}
+.info a{
+    color: #7E7E7E;
+    font-family: "Lato", sans-serif;
+    font-size: clamp(0.75rem, 0.5833rem + 0.3472vw, 1rem);
+    margin-left: 5px;
+}
+a{
+    text-decoration: none;
+}
+@media (max-width:1516px){
+    .search_container{
+        width: 30vw;
+    }
+    .logo{
+        width: 12vw;
+    }
+    .selectarea{
+        width: 7vw;
+    }
+}
+
+@media (max-width:1277px){
+    .logo{
+        width: 13vw;
+    }
+    .info{
+        gap: 7px;
+    }
+    .search_container{
+        margin-left: auto;
+        width: 33vw;
+    }
+    .selectarea{
+        width: 9vw;
+    }
+    .compare{
+        display: flex;
+        width: 52px;
+        flex-wrap: wrap;
+        justify-content: end;
+    }
+    .compare img {
+        width: 2vw;
+    }
+    .info a{
+        width: 50px;
+        justify-content: end;
+        display: flex;
+    }
+}
+@media (max-width:1028px){
+    .info{
+        gap: 0;
+        width: 15vw;
+    }
+    .info a{
+        display: none;
+    }
+    .compare{
+        width: 40px;
+    }
+    .logo{
+        width: 16vw;
+    }
+    #theme-switch{
+        height: 30px;
+        width: 30px;
+    }
+}
+@media (max-width:962px){
+    .logo{
+        width: 18vw;
+    }
+    .info{
+        width: 12vw;
+    }
+    .selectarea2{
+        width: 11vw;
+    }
+    .search_container{
+        width: 35vw;
+    }
+    .selectarea{
+        width: 11vw;
+    }
+}
+@media (max-width:768px){
+    .container_menu{
+        width: 90%;
+    }
+    .header_menu{
+        width: 100%;
+        height: auto;
+        display: flex;
+        align-items: baseline;
+        flex-direction: column;
+        position: relative;
+    }
+    .search_container {
+      width: 95%;
+    }
+    .logo{
+        width: 23vw;
+    }
+    .selectarea{
+        width: 15vw;
+    }
+    #search_input {
+      border: none;
+      padding: 8px;
+      font-size: clamp(0.6875rem, 0.4732rem + 0.4464vw, 0.875rem);
+      width: 60vw;
+    }
+    .info{
+        gap: 1.25vw;
+        position: absolute;
+        top: 22px;
+        right: 70px;
+        
+    }
+    .compare{
+        display: flex;
+        flex-wrap: nowrap;
+        margin-right: 7px;
+    }
+    .compare1,
+    .compare i,
+    .compare1_2
+    .compare1_3 {
+        position: relative;
+        display: inline-block;
+        font-size: clamp(1.0625rem, 0.4911rem + 1.1905vw, 1.5625rem);
+    }  
+    .selectarea2{
+        position: absolute;
+        top: 12px;
+        right: 190px;
+        width: 19vw;
+    }
+    #theme-switch{
+        position: absolute;
+        top: 12px;
+        right: 20px;
+        width: 15px;
+        height: 15px;
+    }
+    .selectarea {
+        width: 19vw;
+    }
+    .compare img {
+        width: 3vw;
+    }
+}
+@media (max-width:465px){
+    .selectarea {
+        width: 23vw;
+    }
+    #search_input {
+        width: 58vw;
+    }
+    .selectarea2{
+        width: 22vw;
+        right: 165px;
+    }
+    .container_menu {
+        width: 98%;
+        margin: 0 auto;
+    }
+    .compare img {
+        width: 3.5vw;
+    }
+}

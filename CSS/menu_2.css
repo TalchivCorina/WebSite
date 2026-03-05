@@ -1,0 +1,150 @@
+.menu_2{
+    width: 100%;
+    height: auto;
+}
+.menu2{
+    width: 100%;
+    display: flex;
+    padding: 15px 0;
+    align-items: center;
+    justify-content: center;
+}
+.primu{
+    width: 80%;
+    display: flex;
+    align-items: center;
+}
+.verde{
+    width: 13.33vw;
+    height: 44px;
+    border-radius: 5px;
+    background: #3BB77E;
+    display: flex;
+    align-items: center;
+    padding: 20px;
+}
+.verde p,
+.subpuncte select,
+.subpuncte p{
+    font-family: "Quicksand", sans-serif;
+    font-weight: 700;
+    font-size: clamp(0.75rem, 0.5833rem + 0.3472vw, 1rem);
+    color: white;
+}
+.verde select{
+    color: white;
+}
+.subpuncte{
+    margin: 0 17px;
+}
+.subpuncte select,
+.subpuncte p{
+    color: #253D4E;
+    border: none;
+}
+.subpuncte select:hover,
+.subpuncte p:hover{
+    color: #3BB77E;
+}
+.logo svg{
+    width: 1.88vw;
+    height: 1.88vw;
+    fill: #253D4E;
+}
+.verde svg{
+    width: 16px;
+    height: 16px;
+    margin-right: 14px;
+    margin-left: 20px;
+}
+.doi{
+    margin-left: auto;
+}
+ .logo .dr{
+    color: #7E7E7E;
+}
+.logo .vr{
+    font-size: clamp(0.75rem, 0.1667rem + 1.2153vw, 1.625rem);
+}
+.wrap {
+    display: flex;
+}
+@media (max-width: 1580px){
+    .verde p{
+        display: none;
+    }
+    .verde{
+        padding: 10px;
+    }
+    .verde img{
+        width: 1.25vw;
+    }
+    .selectarea select {
+        width: 7.5vw;
+    }
+}
+@media (max-width: 1395px){
+    .selectarea select {
+        width: 9vw;
+    }
+    .verde img {
+    margin-right: 14px;
+    }
+    .verde{
+        width: 15vw;
+    }
+    .wrap {
+        flex-wrap: wrap;
+    }
+    .primu {
+        width: 90%;
+    }
+}
+@media (max-width: 1250px){
+    .subpuncte {
+        margin: 0 10px;
+    }
+    .verde svg {
+        margin:0 10px;
+    }
+    .selectarea select {
+        width: 99%;
+    }
+    .verde{
+        width: 17vw;
+    }
+    .verde img {
+        margin-right: 2px;
+    }
+}
+@media (max-width: 926px){
+    .verde {
+        width: 26vw;
+    }
+}
+@media (max-width: 768px){
+    .primu {
+        flex-wrap: wrap;
+        /* display: flex; */
+    }
+    .wrap {
+        margin-top: 20px;
+    }
+        .wrap {
+        flex-wrap: wrap;
+    }
+    .verde {
+        width: 26vw;
+    }
+    .logo svg {
+        width: 3vw;
+    }
+}
+@media (max-width: 535px){
+    .subpuncte {
+        margin: 0 5px;
+    }
+    .verde{
+        width: 35vw;
+    }
+}

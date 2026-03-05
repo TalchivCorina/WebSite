@@ -1,0 +1,98 @@
+#theme-switch{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    margin: 0 auto;
+}
+#theme-switch img:last-child{
+    display: none;
+}
+.darkmode #theme-switch img:last-child{
+    display: block;
+}
+.darkmode #theme-switch img:first-child{
+    display: none;
+}
+
+body {
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+body.darkmode,
+body.darkmode .subpuncte select {
+    background-color: #1e1e1e;
+    color: #f1f1f1;
+}
+.card {
+    border: 1px solid #ccc;
+}  
+body.darkmode .card {
+    background-color: #3b3b3b;
+    color: white;
+    border-color: #444;
+}
+body.darkmode #theme-switch{
+    background-color: #182732;
+}
+body.darkmode .search_container{
+    background-color:#121212;
+}
+body.darkmode .plus,
+body.darkmode .email{
+    background-color: #151414;
+}
+body.darkmode .selectarea select,
+body.darkmode .compare,
+body.darkmode .emailGeneral h2,
+body.darkmode .pret p,
+body.darkmode .color_sec h5{
+    color: #CACACA;
+}
+body.darkmode #search_input,
+body.darkmode .selectarea3 select,
+body.darkmode .selectarea4 select,
+body.darkmode .email .ema,
+body.darkmode .dropdown select{
+    background-color:#121212;
+    color: #CACACA;
+}
+body.darkmode .links .roz{
+    background-color:#00000000 !important;
+    color: #fbb4cb !important;
+}
+body.darkmode .links a,
+body.darkmode .catgorii .unire3{
+    background-color:#3BB77E;
+    color: #DEF9EC;
+}
+body.darkmode .productTitle,
+body.darkmode .infoSnack h2,
+body.darkmode .catgorii .unire3 p,
+body.darkmode .textDeals h3,
+body.darkmode .subpuncte p
+{
+    color: #f1f1f1;
+}
+body.darkmode .uh h2,
+body.darkmode .licategory p{
+    color: rgb(244, 220, 220);
+}
+body.darkmode .page-btn{
+    color: #F2F3F4;
+    background-color: #7E7E7E;
+}
+body.darkmode #popup,
+body.darkmode #popup .pop h2,
+body.darkmode #popup .pop p,
+body.darkmode #popup .pop h3,
+body.darkmode #popup .recenzie h3{
+    background-color: #5a6956;
+    color: #f1f1f1;
+}
+body.darkmode #trimiteRecenzie{
+    color: #b73b3b;
+    background-color: #f9dede;
+}

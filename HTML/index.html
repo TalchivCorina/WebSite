@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nest</title>
+    <link rel="stylesheet" href="../CSS/header1.css">
+    <link rel="stylesheet" href="../CSS/menu_2.css">
+    <link rel="stylesheet" href="../CSS/header.css">
+    <link rel="stylesheet" href="../CSS/pag1.css">
+    <link rel="stylesheet" href="../CSS/pag2.css">
+    <link rel="stylesheet" href="../CSS/pag3.css">
+    <link rel="stylesheet" href="../CSS/pag4.css">
+    <link rel="stylesheet" href="../CSS/pag5_general.css">
+    <link rel="stylesheet" href="../CSS/darkMode.css">
+    <link rel="stylesheet" href="../CSS/footer.css">
+    
+</head>
+<body>
+    <div class="header">
+        <div class="container_menu">
+            <div class="header_content">
+            <div class="left">
+                <a href="">About Us</a>
+                <hr>
+                <a href="">My Account</a>
+                <hr>
+                <a href="">Wishlist</a>
+                <hr>
+                <a href="">Order Tracking</a>
+            </div>
+            <p>100% Secure delivery without contacting the courier</p>
+            <div class="dropdown">
+                <div class="scris"><p>Need help? Call Us:</p> <span>+ 1800 900</span></div>
+                <hr>
+                <select id="categoriile_Lang">
+                    <option>English</option>
+                    <option>Romanian</option>
+                    <option>Russian</option>
+                  </select>
+                  <hr>
+                  <select id="categoriile_">
+                    <option>USD</option>
+                    <option>MDL</option>
+                    <option>EUR</option>
+                  </select>
+            </div>
+        </div>
+        </div>
+    </div>
+    <header>
+        <div class="container_menu">
+            <div class="header_menu">
+                <div class="logo">
+                    <img src="../img/image-removebg-preview.png" alt="">
+                    <div class="unire">
+                        <h1>NEST</h1>
+                        <h6>MART & GROCERY</h6>
+                    </div>
+                </div>
+                <div class="search_container">
+                    <div class="selectarea">
+                      <select id="categoriile">
+                        <option>All Categories</option>
+                        <option>Milks & Dairies</option>
+                        <option>Clothing</option>
+                        <option>Pet Foods</option>
+                        <option>Baking material</option>
+                        <option>Fresh Fruit</option>
+                      </select>
+                    </div>
+                    <hr>
+                    <input type="text" placeholder="Search for items..." id="search_input" />
+
+                    <button id="buton">
+                      <i class="fa fa-search"></i>
+                    </button>
+                </div>
+                <div class="selectarea2">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="M480-480q33 0 56.5-23.5T560-560q0-33-23.5-56.5T480-640q-33 0-56.5 23.5T400-560q0 33 23.5 56.5T480-480Zm0 294q122-112 181-203.5T720-552q0-109-69.5-178.5T480-800q-101 0-170.5 69.5T240-552q0 71 59 162.5T480-186Zm0 106Q319-217 239.5-334.5T160-552q0-150 96.5-239T480-880q127 0 223.5 89T800-552q0 100-79.5 217.5T480-80Zm0-480Z"/></svg>
+                    <select id="categoriileLocation">
+                      <option>Your Location</option>
+                      <option>School</option>
+                      <option>Home</option>
+                      <option>Restuarant</option>
+                      <option>Cinema</option>
+                    </select>
+                  </div>
+                  
+                    <div class="info">
+                        <div class="compare">
+                            <div class="compare1">
+                                <img src="../img/recycle.png" alt="">
+                            </div>
+                        <a href="#comapre">Compare</a>
+                        </div> 
+                        <div class="compare">
+                            <div class="compare1">
+                                 <img src="../img/like.png" alt="">
+                            </div>
+                            <a href="#wishlist">Wishlist</a>
+                        </div>
+                        <div class="compare">
+                            <div class="compare1">
+                                <img src="../img/shopping-cart.png" alt="" id="cartImg">
+                            </div>
+                            <a href="../HTML/cos.html" >Cart</a>
+                        </div>
+                        <div class="compare">
+                             <img src="../img/people.png" alt="">
+                            <a href="#account">Account</a>
+                        </div>
+                  </div>
+                  <button id="theme-switch">
+                    <img src="../img/brightness-and-contrast.png" alt="Night Mode">
+                    <img src="../img/white mode.png" alt="Light Mode">
+                  </button>
+                </div>
+            </div>
+    </header>
+    <section class="menu_2">
+        <div class="container_menu">
+            <div class="menu2">
+                <div class="primu">
+                    <div class="verde">
+                          <img src="../img/menu.png" alt="">
+                        <p>Browse</p>
+                        <div class="selectarea">
+                            <select id="categoriile">
+                              <option>All Categories</option>
+                              <option>Milks & Dairies</option>
+                              <option>Clothing</option>
+                              <option>Pet Foods</option>
+                              <option>Baking material</option>
+                              <option>Fresh Fruit</option>
+                            </select>
+                          </div>
+                    </div>
+                    <div class="wrap">
+                    <div class="subpuncte">
+                        <p>Deals</p>
+                    </div>
+                    <div class="subpuncte">
+                        <select id="categoriileVerzi">
+                            <option>Home</option>
+                            <option value="diversitate">Products</option>
+                            <option value="categorie">Category</option>
+                            <option value="fill">Fill by price</option>
+                        </select>
+                    </div>
+                    <div class="subpuncte">
+                        <p>About</p>
+                    </div>
+                    <div class="subpuncte">
+                        <select id="categoriileShop">
+                            <option>Shop</option>
+                            <option>Vegetables</option>
+                            <option>Fruits</option>
+                            <option>Pet food</option>
+                        </select>
+                    </div>
+                    <div class="subpuncte">
+                        <select id="categoriileSaituri">
+                            <option>Vendors</option>
+                            <option value="https://www.walmart.com/">Walmart</option>
+                            <option value="https://www.metro.md/">Metro</option>
+                            <option value="https://linella.md/ro">Linella</option>
+                        </select>
+                    </div>
+                    <div class="subpuncte">
+                        <select id="categoriileVerzi">
+                            <option>Mega menu</option>
+                            <option>Combo box</option>
+                            <option>Mega sales</option>
+                        </select>
+                    </div>
+                    <div class="subpuncte">
+                        <select id="categoriileVerzi">
+                            <option>Pages</option>
+                            <option>Facebook</option>
+                            <option>Twitter</option>
+                            <option>Telegram</option>
+                        </select>
+                    </div>
+                    <div class="subpuncte">
+                        <p>Contact</p>
+                    </div>
+                    </div>
+                </div>
+                <div class="doi ">
+                    <div class="logo">
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="M480-40v-80h280v-40H600v-320h160v-40q0-116-82-198t-198-82q-116 0-198 82t-82 198v40h160v320H200q-33 0-56.5-23.5T120-240v-280q0-74 28.5-139.5T226-774q49-49 114.5-77.5T480-880q74 0 139.5 28.5T734-774q49 49 77.5 114.5T840-520v400q0 33-23.5 56.5T760-40H480ZM200-240h80v-160h-80v160Zm480 0h80v-160h-80v160ZM200-400h80-80Zm480 0h80-80Z"/></svg>                        <div class="unire">
+                            <h1 class="vr">1900 - 888</h1>
+                            <h6 class="dr">24/7 Support Center</h6>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="section1">
+    <div class="container_menu">
+        <div class="snack">
+            <div class="infoSnack">
+                <h2 id="titlu">Snack</h2>
+                <div class="adauga">
+                    <span><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="M240-200h120v-200q0-17 11.5-28.5T400-440h160q17 0 28.5 11.5T600-400v200h120v-360L480-740 240-560v360Zm-80 0v-360q0-19 8.5-36t23.5-28l240-180q21-16 48-16t48 16l240 180q15 11 23.5 28t8.5 36v360q0 33-23.5 56.5T720-120H560q-17 0-28.5-11.5T520-160v-200h-80v200q0 17-11.5 28.5T400-120H240q-33 0-56.5-23.5T160-200Zm320-270Z"/></svg></span>
+                    <span><p>Home    ></p></span>
+                    <p>Shop     ></p>
+                    <p id="titlu2">Snack</p>
+                </div>
+            </div>
+            <div class="catgorii" id="containerCategorii">
+                <div class="unire3">
+                    <i class="fa-solid fa-xmark"></i>
+                    <p>Cabbage</p>
+                </div>
+                <div class="unire3">
+                    <i class="fa-solid fa-xmark"></i>
+                    <p>Broccoli</p>
+                </div>
+                <div class="unire3">
+                    <i class="fa-solid fa-xmark"></i>
+                    <p>Artichoke</p>
+                </div>
+                <div class="unire3">
+                    <i class="fa-solid fa-xmark"></i>
+                    <p>Celery</p>
+                </div>
+                <div class="unire3">
+                    <i class="fa-solid fa-xmark"></i>
+                    <p>Spinach</p>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+          <div class="filtrare">
+            <div class="categorie">
+                <div class="uh">
+                    <h2>Category</h2>
+                    <hr>
+                </div>
+                <div class="ulcategory">
+                    <div class="licategory">
+                        <img src="../img/category2.png" alt="">
+                        <p>Milks & Dairies</p>
+                        <div class="num"></div>
+                    </div>
+                    <div class="licategory">
+                        <img src="../img/category3.png" alt="">
+                        <p>Clothing</p>
+                        <div class="num"></div>
+                    </div>
+                    <div class="licategory">
+                        <img src="../img/category4.png" alt="">
+                        <p>Pet Foods</p>
+                        <div class="num"></div>
+                    </div>
+                    <div class="licategory">
+                        <img src="../img/category5.png" alt="">
+                        <p>Baking material</p>
+                        <div class="num"></div>
+                    </div>
+                    <div class="licategory">
+                        <img src="../img/category1.png" alt="">
+                        <p>Fresh Fruit</p>
+                        <div class="num"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="new2 fill">
+                <div class="uh">
+                    <h2>Fill by price</h2>
+                    <hr>
+                </div>
+                    <div class="price_imp">
+                        <input type="range" id="slider" min="0" max="2000" value="1000">
+                        <div class="pret">
+                            <p>From:          <span>$0</span></p>
+                            <div class="dre"><p>To:          <span class="last">$1,000</span></p></div>
+                        </div>
+                    </div>
+                    <div class="color_sec">
+                        <h5>Color</h5>
+                        <label><input type="checkbox"> Red </label><br>
+                        <label><input type="checkbox"> Green </label><br>
+                        <label><input type="checkbox"> Blue </label>
+
+                        <h5>Item Condition</h5>
+                        <label><input type="checkbox"> New </label><br>
+                        <label><input type="checkbox"> Refurbished </label><br>
+                        <label><input type="checkbox"> Used </label>
+                    <button class="filter_but"><i class="fa-solid fa-filter"></i> Filter</button>
+                    <img src="../img/frunze_fill.png" alt="">
+                </div>
+            </div>
+            <div class="new2">
+                <div class="uh">
+                    <h2>New products</h2>
+                    <hr>
+                </div>
+                <div class="newProd">
+                    <div class="unire2">
+                        <img src="../img/img93.jpg" alt="">
+                        <div class="info2">
+                            <h3>Lemon Tart</h3>
+                            <p>$4.20</p>
+                            <span class="star_btn">★</span>
+                        </div>
+                    </div>
+                    <div class="unire2">
+                        <img src="../img/img80.webp" alt="">
+                        <div class="info2">
+                            <h3>Ripe Mango</h3>
+                            <p>$5.20</p>
+                            <span class="star_btn">★</span>
+                        </div>
+                    </div>
+                    <div class="unire2">
+                        <img src="../img/img84.jpg" alt="">
+                        <div class="info2">
+                            <h3>Pumpkin</h3>
+                            <p>$3.20</p>
+                            <span class="star_btn">★</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+          </div>
+          <div class="produse" id="Products">
+            <div class="found">
+                <p>We found <span class="number">0</span> items for you</p>
+                <div class="dreapta">
+                <div class="selectarea3">
+                      <img src="../img/menus.png" alt="">
+                    <p>Show:</p>
+                    <select id="categoriileShow">
+                      <option>50</option>
+                      <option>25</option>
+                      <option>10</option>
+                      <option>5</option>
+                    </select>
+                  </div>
+                  <div class="selectarea4">
+                    <img src="../img/menu_1.png" alt="">
+                    <p>Sort_by: </p>
+                    <select id="categoriileSort">
+                      <option>Featured</option>
+                      <option>Descending</option>
+                      <option>Ascending</option>
+                    </select>
+                  </div>
+                </div>
+            </div>
+            <div class="diversitate"></div>
+            <div class="pagination"></div>
+          
+          <section class="jos">
+            <div class="textDeals">
+                <h3>Deals Of The Day</h3>
+                <p>All Deals ></p>
+            </div>
+            <div class="deals">
+                <div class="deals1">
+                    <img src="../img/deals1.png" alt="">
+                    <div class="ambele">
+                        <div class="timer" id="timer1">
+                            <div class="timeer"><span id="days1">0</span><p>Days</p></div>
+                            <div class="timeer"><span id="hours1">0</span><p>Hours</p></div>
+                            <div class="timeer"><span id="minutes1">0</span><p>Mins</p></div>
+                            <div class="timeer"><span id="seconds1">0</span><p>Sec</p></div>
+                        </div>
+                        <div class="plus info1">
+                            <h2 class="productTitle">Seeds of Change Organic Quinoa, Brown</h2>
+                            <p><span>★</span> (4.0)</p>
+                            <h3>By <span>NestFood</span></h3>
+                            <div class="asa">
+                            <div class="price">
+                                <span class="discounted">$32.85</span>
+                                <span class="original">33.8</span>
+                            </div>
+                            <div class="links">
+                                <a href="#" class="roz"><i class="fa-solid fa-heart"></i></a>
+                                <a class="cart" href="#"><i class="fa-solid fa-cart-shopping"></i>Add</a>
+                            </div>
+                        </div>
+                        </div>                     
+                    </div>
+                </div>
+                <div class="deals1">
+                    <img src="../img/deals2.png" alt="">
+                    <div class="ambele">
+                        <div class="timer" id="timer2">
+                            <div class="timeer"><span id="days2">0</span><p>Days</p></div>
+                            <div class="timeer"><span id="hours2">0</span><p>Hours</p></div>
+                            <div class="timeer"><span id="minutes2">0</span><p>Mins</p></div>
+                            <div class="timeer"><span id="seconds2">0</span><p>Sec</p></div>
+                        </div>
+                        <div class="plus info1">
+                            <h2 class="productTitle">Predue Simply Smart Organics Gluten</h2>
+                            <p><span>★</span> (4.0)</p>
+                            <h3>By <span>Old EL Paso</span></h3>
+                            <div class="asa">
+                            <div class="price">
+                                <span class="discounted">$24.85</span>
+                                <span class="original">26.8</span>
+                            </div>
+                            <div class="links">
+                                <a href="#" class="roz"><i class="fa-solid fa-heart"></i></a>
+                                <a class="cart" href="#"><i class="fa-solid fa-cart-shopping"></i>Add</a>
+                            </div>
+                        </div>
+                        </div>                     
+                    </div>
+                </div>
+                <div class="deals1">
+                    <img src="../img/deals3.png" alt="">
+                    <div class="ambele">
+                        <div class="timer" id="timer3">
+                            <div class="timeer"><span id="days3">0</span><p>Days</p></div>
+                            <div class="timeer"><span id="hours3">0</span><p>Hours</p></div>
+                            <div class="timeer"><span id="minutes3">0</span><p>Mins</p></div>
+                            <div class="timeer"><span id="seconds3">0</span><p>Sec</p></div>
+                        </div>
+                        <div class="plus info1">
+                            <h2 class="productTitle">Signature Wood-Fired Mushroom</h2>
+                            <p><span>★</span> (3.0)</p>
+                            <h3>By <span>Progresso</span></h3>
+                            <div class="asa">
+                            <div class="price">
+                                <span class="discounted">$12.85</span>
+                                <span class="original">13.8</span>
+                            </div>
+                            <div class="links">
+                                <a href="#" class="roz"><i class="fa-solid fa-heart"></i></a>
+                                <a class="cart" href="#"><i class="fa-solid fa-cart-shopping"></i>Add</a>
+                            </div>
+                        </div>
+                        </div>                     
+                    </div>
+                </div>
+                <div class="deals1">
+                    <img src="../img/deals4.png" alt="">
+                    <div class="ambele">
+                        <div class="timer" id="timer4">
+                            <div class="timeer"><span id="days4">0</span><p>Days</p></div>
+                            <div class="timeer"><span id="hours4">0</span><p>Hours</p></div>
+                            <div class="timeer"><span id="minutes4">0</span><p>Mins</p></div>
+                            <div class="timeer"><span id="seconds4">0</span><p>Sec</p></div>
+                        </div>
+                        <div class="plus info1">
+                            <h2 class="productTitle">Simply Lemonade with Raspberry Juice</h2>
+                            <p><span>★</span> (3.0)</p>
+                            <h3>By <span>Yoplait</span></h3>
+                            <div class="asa">
+                            <div class="price">
+                                <span class="discounted">$15.85</span>
+                                <span class="original">16.8</span>
+                            </div>
+                            <div class="links">
+                                <a href="#" class="roz"><i class="fa-solid fa-heart"></i></a>
+                                <a class="cart" href="#"><i class="fa-solid fa-cart-shopping"></i>Add</a>
+                            </div>
+                        </div>
+                        </div>                     
+                    </div>
+                </div>
+            </div>
+          </section>
+        </div>
+        </div>
+    </div>
+    </section>
+    <section class="section3" id="account">
+        <div class="container_menu">
+            <div class="pag3">
+                <div class="emailGeneral">
+                    <h2>Stay home & get your daily
+                        needs from our shop</h2>
+                    <h3>Start You'r Daily Shopping with <span>Nest Mart</span></h3>
+                    <div class="email">
+                        <i class="fa-regular fa-paper-plane"></i>
+                        <input type="email" placeholder="Your email address" class="ema"/>
+                        <p>Subscribe</p>
+                    </div>
+                </div>
+                <img src="../img/curier.png" alt="">
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="container_menu">
+            <div class="foot">
+                <div class="adrese">
+                    <div class="logo">
+                        <img src="../img/image-removebg-preview.png" alt="">
+                        <div class="unire">
+                            <h1>NEST</h1>
+                            <h6>MART & GROCERY</h6>
+                        </div>
+                    </div>
+                    <p>Awesome grocery store website template</p>
+                        <div class="contacti"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="M480-480q33 0 56.5-23.5T560-560q0-33-23.5-56.5T480-640q-33 0-56.5 23.5T400-560q0 33 23.5 56.5T480-480Zm0 294q122-112 181-203.5T720-552q0-109-69.5-178.5T480-800q-101 0-170.5 69.5T240-552q0 71 59 162.5T480-186Zm0 106Q319-217 239.5-334.5T160-552q0-150 96.5-239T480-880q127 0 223.5 89T800-552q0 100-79.5 217.5T480-80Zm0-480Z"/></svg>
+                            <a href="">Address: S121 W Campbell Ave undefined Kent, Utah S3127 United States</a></div>
+                        <div class="contacti"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="M480-40v-80h280v-40H600v-320h160v-40q0-116-82-198t-198-82q-116 0-198 82t-82 198v40h160v320H200q-33 0-56.5-23.5T120-240v-280q0-74 28.5-139.5T226-774q49-49 114.5-77.5T480-880q74 0 139.5 28.5T734-774q49 49 77.5 114.5T840-520v400q0 33-23.5 56.5T760-40H480ZM200-240h80v-160h-80v160Zm480 0h80v-160h-80v160ZM200-400h80-80Zm480 0h80-80Z"/></svg>
+                            <a href="">Call Us: (+91) - 540-025-124553</a></div>
+                        <div class="contacti"><i class="fa-regular fa-paper-plane"></i>
+                            <a href="">Emails: <span class="__cf_email__" data-cfemail="a5d6c4c9c0e5ebc0d6d18bc6cac8">[email&#160;protected]</span></a></div>
+                        <div class="contacti"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="M600-160q-134 0-227-93t-93-227q0-133 93-226.5T600-800q133 0 226.5 93.5T920-480q0 134-93.5 227T600-160Zm0-80q100 0 170-70t70-170q0-100-70-170t-170-70q-100 0-170 70t-70 170q0 100 70 170t170 70Zm91-91 57-57-108-108v-144h-80v177l131 132ZM80-600v-80h160v80H80ZM40-440v-80h200v80H40Zm40 160v-80h160v80H80Zm520-200Z"/></svg>
+                            <a href="">Hours: 10:00 - 18:00, Mon - Sat</a></div>
+                </div>
+            
+                <div class="section">
+                    <h2>Company</h2>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Delivery Information</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Support Center</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+                
+                <div class="section">
+                    <h2>Account</h2>
+                    <ul>
+                        <li><a href="#">Sign In</a></li>
+                        <li><a href="#">View Cart</a></li>
+                        <li><a href="#">My Wishlist</a></li>
+                        <li><a href="#">Track My Order</a></li>
+                        <li><a href="#">Help Ticket</a></li>
+                        <li><a href="#">Shipping Details</a></li>
+                        <li><a href="#">Compare products</a></li>
+                    </ul>
+                </div>
+                
+                <div class="section">
+                    <h2>Corporate</h2>
+                    <ul>
+                        <li><a href="#">Become a Vendor</a></li>
+                        <li><a href="#">Affiliate Program</a></li>
+                        <li><a href="#">Farm Business</a></li>
+                        <li><a href="#">Farm Careers</a></li>
+                        <li><a href="#">Our Suppliers</a></li>
+                        <li><a href="#">Accessibility</a></li>
+                        <li><a href="#">Promotions</a></li>
+                    </ul>
+                </div>
+                
+                <div class="section">
+                    <h2>Popular</h2>
+                    <ul>
+                        <li><a href="#">Milk & Flavoured Milk</a></li>
+                        <li><a href="#">Butter and Margarine</a></li>
+                        <li><a href="#">Eggs Substitutes</a></li>
+                        <li><a href="#">Marmaludes</a></li>
+                        <li><a href="#">Sour Cream and Dips</a></li>
+                        <li><a href="#">Tea & Kombucha</a></li>
+                        <li><a href="#">Cheese</a></li>
+                    </ul>
+                </div>
+
+            <div class="app">
+                <h2>Install App</h2>
+                    <div class="imagini">
+                        <img src="../img/AppleStore.jpg" alt="">
+                        <img src="../img/GooglePlay.jpg" alt="">
+                    </div>
+                    <p>Secured Payment Gateways</p>
+            </div>
+        </div>
+        </div>
+    </footer>
+    <script type="text/javascript" src="../JS/script.js" defer></script>
+</body>
+</html>

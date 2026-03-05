@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cart Page</title>
+    <link rel="stylesheet" href="../CSS/cos.css"> 
+    <style>
+        
+    </style>
+</head>
+<body class="bodyCart">
+    <h2 class="tit">Cart:</h2>
+    <div class="unire">
+        <div id="divafisare"></div>
+        <div class="card2">
+            <div class="form-container">
+                <h2>Customer Payment</h2>
+                <form id="paymentForm">
+                  <div class="input-group ">
+                    <label for="nume">Last Name</label>
+                    <input type="text" id="nume" name="nume" required>
+                  </div>
+                  <div class="input-group">
+                    <label for="prenume">First Name</label>
+                    <input type="text" id="prenume" name="prenume" required>
+                  </div>
+                  <div class="input-group">
+                    <label for="telefon">Phone Number</label>
+                    <input type="tel" id="telefon" name="telefon" required>
+                  </div>
+                  <div class="input-group unire">
+                    <label for="suma">Total Amount:</label>
+                    <p id="suma"></p>
+                  </div>
+                  <div class="input-group">
+                    <label for="iban">Bank Account Number</label>
+                    <input type="text" id="iban" name="iban" required>
+                  </div>
+                  <button type="submit" class="butan">Buy</button>
+                </form>
+              </div>
+        </div>
+    </div>
+    <div class="butoane">
+        <button class="back-button" onclick="goBack()">Back</button>
+        <button class="checkout" onclick="checkOut()">Checkout</button>
+    </div>
+    <script>
+        function afisarecos() {
+            const tasks = JSON.parse(localStorage.getItem("tasks")) || [];
+            const list = document.getElementById("divafisare");
+            list.innerHTML = "<ul></ul>";
+            const ul = list.querySelector("ul");
+
+            tasks.forEach(function (task, index) {
+                const hr = document.createElement("hr");
+                const li = document.createElement("li");
+                li.innerHTML = task;
+                const deleteBtn = document.createElement("button");
+                deleteBtn.textContent = "X";
+                deleteBtn.classList.add("delete-btn");
+                deleteBtn.onclick = function () {
+                    const tasks = JSON.parse(localStorage.getItem("tasks")) || [];
+                    tasks.splice(index, 1);
+                    localStorage.setItem("tasks", JSON.stringify(tasks));
+                    afisarecos();
+                    claculTzotal();
+                };
+                li.appendChild(deleteBtn);
+                li.appendChild(hr);
+                ul.appendChild(li);
+            });
+            claculTzotal();
+        }
+        function claculTzotal() {
+        const tasks = JSON.parse(localStorage.getItem("tasks")) || [];
+        let total = 0;
+
+        tasks.forEach(task => {
+            const tempDiv = document.createElement("div");
+            tempDiv.innerHTML = task;
+
+            const priceElement = tempDiv.querySelector(".discounted");
+            
+            if (priceElement) {
+                const priceText = priceElement.textContent.replace(/[^\d.,]/g, "").replace(",", ".");
+                console.log('Preț extras:', priceText); 
+                const price = parseFloat(priceText);
+                console.log('Preț convertit:', price);
+                console.log(price);
+                if (!isNaN(price)) {
+                    total += price; 
+                }
+            }
+        });
+        const sumaInput = document.getElementById("suma");
+        if (sumaInput) {
+            sumaInput.textContent = "$" + total.toFixed(2); 
+        }
+    }
+
+    function checkOut() {
+        const card = document.querySelector(".card2");
+        if (card) {
+            card.style.display = (card.style.display === "none" || card.style.display === "") ? "flex" : "none";
+        }
+    }
+    function goBack() {
+        window.location.href = "../HTML/index.html";
+    }
+    window.onload = afisarecos;
+    </script>
+</body>
+</html>
